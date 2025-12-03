@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+}
+
+/* LOGIN */
+.login-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(#242424, #111);
+}
+
+.login-container {
+    background: white;
+    padding: 40px;
+    width: 350px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.login-logo {
+    width: 80px;
+    margin-bottom: 20px;
+}
+
+.login-container input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.login-container button {
+    width: 95%;
+    padding: 12px;
+    background: #008cff;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-info {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/* HOME */
+header {
+    background: #008cff;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header input {
+    padding: 12px;
+    width: 60%;
+    border-radius: 6px;
+    border: none;
+    margin-top: 10px;
+    font-size: 17px;
+}
+
+.produtos-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+}
+
+.produto {
+    background: white;
+    width: 250px;
+    margin: 15px;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0px 2px 8px #00000022;
+}
+
+.produto img {
+    width: 120px;
+    height: 120px;
+}
+
+.melhor-preco {
+    background: #00c851;
+    color: white;
+    padding: 6px;
+    border-radius: 6px;
+    margin-top: 10px;
+}
